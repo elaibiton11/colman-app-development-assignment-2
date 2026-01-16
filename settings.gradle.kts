@@ -19,6 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Colman-tutorial-2"
+rootProject.name = "app-development-assignment-2"
 include(":app")
  

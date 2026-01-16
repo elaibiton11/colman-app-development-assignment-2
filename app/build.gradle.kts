@@ -4,15 +4,13 @@ plugins {
 }
 
 android {
-    namespace = "com.example.colman_tutorial_2"
-    compileSdk {
-        version = release(36)
-    }
+    namespace = "com.example.app_development_assignment_2"
+    compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.example.colman_tutorial_2"
-        minSdk = 30
-        targetSdk = 36
+        applicationId = "com.example.app_development_assignment_2"
+        minSdk = 29
+        targetSdk = 35
         versionCode = 1
         versionName = "1.0"
 
@@ -22,10 +20,7 @@ android {
     buildTypes {
         release {
             isMinifyEnabled = false
-            proguardFiles(
-                getDefaultProguardFile("proguard-android-optimize.txt"),
-                "proguard-rules.pro"
-            )
+            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
         }
     }
     compileOptions {
@@ -38,6 +33,7 @@ android {
 }
 
 dependencies {
+
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.appcompat)
     implementation(libs.material)
